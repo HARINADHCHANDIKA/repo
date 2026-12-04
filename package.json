@@ -1,3 +1,4 @@
+
 {
   "name": "harinadh-devops-portfolio",
   "private": true,
@@ -5,7 +6,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc --noEmit && vite build",
+    "build": "node ./node_modules/typescript/bin/tsc --noEmit && vite build",
     "preview": "vite preview"
   },
   "dependencies": {
